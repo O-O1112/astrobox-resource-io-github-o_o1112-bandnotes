@@ -1,7 +1,7 @@
 # 腕上便签（AstroBox V2 资源仓库）
 
 - **应用 ID**：`io.github.o_o1112.bandnotes`
-- **版本**：`v1.0.0`（`versionCode: 1`）
+- **版本**：`v1.0.1`（`versionCode: 2`）
 - **源码仓库**：<https://github.com/O-O1112/band-notes>
 - **支持设备（16 款小米穿戴机型）**：
   - `1_Band9Pro-10Pro-8Pro__bandnotes.rpk`：`xmb9p` / `xmb10p`（336×480，横滑 QWERTY 全键盘）
