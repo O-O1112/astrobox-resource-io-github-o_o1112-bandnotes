@@ -209,22 +209,5 @@
       ]
     }
   },
-  "ext": {
-    "bundledResources": {
-      "recommended": [
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandcalc"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandbrowser"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandlevel"
-        }
-      ]
-    }
-  }
+  "ext": {}
 }
